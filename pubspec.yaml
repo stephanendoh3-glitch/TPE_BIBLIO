@@ -1,0 +1,18 @@
+name: bibliotheque_v2
+description: >-
+  V2 — Application mobile connectée : Flutter + API REST Laravel.
+  Gestion d'une bibliothèque universitaire (Groupe 1).
+publish_to: 'none'   # pas de publication sur pub.dev
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  provider: ^6.1.1
+
+flutter:
+  uses-material-design: true
